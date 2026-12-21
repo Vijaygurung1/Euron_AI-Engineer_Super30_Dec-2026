@@ -1,12 +1,12 @@
 1.Topic : How AI Changing-HealthCare
 
-##1.Slide 1: AI in Healthcare – Smarter Care, Faster :
+## 1.Slide 1: AI in Healthcare – Smarter Care, Faster :
 
 We all know healthcare is one of the most important parts of our lives. Traditionally, doctors used their knowledge, experience and medical reports to diagnose diseases.
 
 But today, AI is helping healthcare professionals analyse information faster, detect diseases earlier and improve patient care.
 
-##Slide 2: Traditional Care vs AI-Powered Care :
+## Slide 2: Traditional Care vs AI-Powered Care :
 
 In traditional healthcare, doctors manually examine patients, analyse reports and identify possible diseases.This process can sometimes be time-consuming.
 
@@ -14,7 +14,7 @@ With AI-powered healthcare, systems can analyse large amounts of medical data, i
 
 For example, AI can help analyse X-rays, MRI scans and other medical images.This doesn't mean AI replaces doctors. It simply helps them work more efficiently and make better-informed decisions.
 
-##Slide 3: LumineticsCore – AI That Screens Eyes :
+## Slide 3: LumineticsCore – AI That Screens Eyes :
 
 One interesting example is LumineticsCore, previously known as IDx-DR.
 
@@ -23,7 +23,7 @@ It is an AI-based system designed to detect diabetic retinopathy, which is an ey
 The system analyses photographs of the retina using artificial intelligence and provides a screening result. The interesting part is that it can perform this assessment autonomously, without requiring a specialist to interpret the images. In 2018, it received FDA marketing authorisation in the United States.
 This is a great example of how AI can support early disease detection.
 
-##Slide 4: ChatGPT in Healthcare – Helpful but Imperfect :
+## Slide 4: ChatGPT in Healthcare – Helpful but Imperfect :
 
 I have personally used ChatGPT to understand different topics and simplify complex information.
 
@@ -35,7 +35,7 @@ Therefore, we should use it as an information assistant, not as a replacement fo
 
 This shows that even powerful AI tools have limitations.
 
-##Slide 5: Four Risks We Must Manage
+## Slide 5: Four Risks We Must Manage
 
 "Although AI has many advantages, we also need to understand its risks.
 
